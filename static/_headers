@@ -1,6 +1,7 @@
 /*
   Strict-Transport-Security: max-age=63072000
 
+# Hugo fingerprints these file names, so a changed file gets a new address.
 /css/*
   Cache-Control: public, max-age=31536000, immutable
 

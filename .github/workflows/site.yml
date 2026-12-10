@@ -8,6 +8,7 @@ on:
 
     paths:
       - "archetypes/**"
+      - "assets/**"
       - "content/**"
       - "data/**"
       - "layouts/**"
@@ -22,6 +23,7 @@ on:
 
     paths:
       - "archetypes/**"
+      - "assets/**"
       - "content/**"
       - "data/**"
       - "layouts/**"
@@ -50,6 +52,7 @@ jobs:
 
         with:
           submodules: recursive
+          persist-credentials: false
 
       # The version Vercel built with, so the output stays identical across the move.
       - name: Setting Up Hugo
