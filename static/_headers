@@ -1,0 +1,8 @@
+/*
+  Strict-Transport-Security: max-age=63072000
+
+/css/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/js/*
+  Cache-Control: public, max-age=31536000, immutable
