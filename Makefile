@@ -25,19 +25,3 @@ install-git:
 .PHONY: install-npm
 install-npm:
 	bash ./scripts/install/npm.sh
-
-.PHONY: install-vercel-cli
-install-vercel-cli:
-	bash ./scripts/install/vercel-cli.sh
-
-.PHONY: ci-verify
-ci-verify:
-	bash ./scripts/ci/verify.sh $(environment)
-
-.PHONY: ci-build
-ci-build:
-	bash ./scripts/ci/build.sh
-
-.PHONY: ci-deploy
-ci-deploy:
-	bash ./scripts/ci/deploy.sh $(org) $(project) $(token)
