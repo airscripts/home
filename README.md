@@ -1,4 +1,4 @@
-# Home
+# Site
 Site's core, containing all references to socials, projects and so on.
 
 ## Contents
@@ -10,11 +10,11 @@ Site's core, containing all references to socials, projects and so on.
 - [License](#license)
 
 ## Installation
-Follow the steps below to make use of Home.
+Follow the steps below to make use of Site.
 
 Clone this repository:
 ```bash
-git clone https://github.com/airscripts/home.git
+git clone https://github.com/airscripts/site.git
 ```
 
 ## Usage
@@ -28,7 +28,7 @@ docker compose up
 
 ## Contributing
 Contributions and suggestions about how to improve this project are welcome!
-Please follow [our contribution guidelines](https://github.com/airscripts/home/blob/main/CONTRIBUTING.md).
+Please follow [our contribution guidelines](https://github.com/airscripts/site/blob/main/CONTRIBUTING.md).
 
 ## Support
 If you want to support my work you can do it by following me, leaving a star, sharing my projects or also donating at the links below.  
@@ -42,4 +42,4 @@ Choose what you find more suitable for you:
 </a>
 
 ## License  
-This repository is licensed under [MIT License](https://github.com/airscripts/home/blob/main/LICENSE).
+This repository is licensed under [MIT License](https://github.com/airscripts/site/blob/main/LICENSE).
