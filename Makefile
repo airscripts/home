@@ -21,7 +21,3 @@ install-hugo:
 .PHONY: install-git
 install-git:
 	bash ./scripts/install/git.sh $(environment)
-
-.PHONY: install-npm
-install-npm:
-	bash ./scripts/install/npm.sh
